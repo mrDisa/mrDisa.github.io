@@ -1,0 +1,1 @@
+import{h as e,p as t}from"./ui-w6HVhnCS.js";import{i as n}from"./link-B0jY4hPE.js";var r=e(t(),1),i=r.useLayoutEffect;function a(e){let t=n();return r.useCallback(n=>t.navigate({...n,from:n.from??e?.from}),[e?.from,t])}function o(e){let t=n(),o=a(),s=r.useRef(null);return i(()=>{s.current!==e&&(o(e),s.current=e)},[t,e,o]),null}export{a as n,i as r,o as t};
